@@ -1,0 +1,70 @@
+image,actual,predicted
+black_spot\Black spot 140.jpg,black_spot,black_spot
+black_spot\Black spot 144.jpg,black_spot,black_spot
+black_spot\Black spot 145.jpg,black_spot,black_spot
+black_spot\Black spot 151.jpg,black_spot,black_spot
+black_spot\Black spot 160.jpg,black_spot,black_spot
+black_spot\Black spot 166.jpg,black_spot,black_spot
+black_spot\Black spot 168.jpg,black_spot,black_spot
+black_spot\Black spot 170.jpg,black_spot,black_spot
+black_spot\Black spot 172.jpg,black_spot,black_spot
+black_spot\Black spot 19.jpg,black_spot,canker
+black_spot\Black spot 20.jpg,black_spot,canker
+black_spot\Black spot 86.jpg,black_spot,black_spot
+black_spot\Black spot 92.jpg,black_spot,black_spot
+canker\Canker 1.jpg,canker,greening
+canker\Canker 17.jpg,canker,canker
+canker\Canker 29.jpg,canker,canker
+canker\Canker 37.jpg,canker,canker
+canker\Canker 39.jpg,canker,canker
+canker\Canker 4.jpg,canker,canker
+canker\Canker 44.jpg,canker,canker
+canker\Canker 53.jpg,canker,canker
+canker\Canker 58.jpg,canker,canker
+canker\Canker 7.jpg,canker,canker
+canker\Canker 75.jpg,canker,canker
+canker\Canker 80.jpg,canker,canker
+greening\Greening 1.jpeg,greening,greening
+greening\Greening 12.jpg,greening,greening
+greening\Greening 13.jpg,greening,greening
+greening\Greening 21.jpg,greening,greening
+greening\Greening 38.jpg,greening,greening
+greening\Greening 44.jpg,greening,greening
+greening\Greening 46.jpg,greening,greening
+greening\Greening 49.jpg,greening,greening
+greening\Greening 51.jpg,greening,greening
+greening\Greening 61.jpg,greening,greening
+greening\Greening 63.jpg,greening,greening
+greening\Greening 77.jpg,greening,greening
+greening\Greening 86.jpg,greening,greening
+greening\Greening 92.jpg,greening,greening
+healthy\Healthy 100.png,healthy,healthy
+healthy\Healthy 107.png,healthy,healthy
+healthy\Healthy 11.jpg,healthy,healthy
+healthy\Healthy 119.png,healthy,healthy
+healthy\Healthy 120.png,healthy,healthy
+healthy\Healthy 125.png,healthy,healthy
+healthy\Healthy 131.png,healthy,healthy
+healthy\Healthy 137.png,healthy,healthy
+healthy\Healthy 14.jpg,healthy,healthy
+healthy\Healthy 15.jpg,healthy,healthy
+healthy\Healthy 153.png,healthy,healthy
+healthy\Healthy 158.png,healthy,healthy
+healthy\Healthy 173.png,healthy,healthy
+healthy\Healthy 176.png,healthy,healthy
+healthy\Healthy 180.png,healthy,healthy
+healthy\Healthy 197.png,healthy,healthy
+healthy\Healthy 20.jpg,healthy,healthy
+healthy\Healthy 200.png,healthy,healthy
+healthy\Healthy 22.jpg,healthy,healthy
+healthy\Healthy 58.png,healthy,healthy
+healthy\Healthy 65.png,healthy,healthy
+healthy\Healthy 67.png,healthy,healthy
+healthy\Healthy 74.png,healthy,healthy
+healthy\Healthy 76.png,healthy,healthy
+healthy\Healthy 80.png,healthy,healthy
+healthy\Healthy 96.png,healthy,healthy
+scab\Scab 10.jpg,scab,scab
+scab\Scab 101.jpg,scab,scab
+scab\Scab 111.jpg,scab,scab
+scab\Scab 112.jpg,scab,scab

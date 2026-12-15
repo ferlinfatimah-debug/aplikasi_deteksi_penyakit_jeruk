@@ -1,0 +1,229 @@
+{
+  "classes": [
+    "healthy",
+    "canker",
+    "black_spot",
+    "greening",
+    "scab"
+  ],
+  "class_counts": {
+    "train": {
+      "black_spot": 59,
+      "canker": 56,
+      "greening": 59,
+      "healthy": 120,
+      "scab": 9
+    },
+    "validation": {
+      "black_spot": 12,
+      "canker": 12,
+      "greening": 11,
+      "healthy": 27,
+      "scab": 1
+    },
+    "test": {
+      "black_spot": 13,
+      "canker": 12,
+      "greening": 14,
+      "healthy": 26,
+      "scab": 4
+    }
+  },
+  "dataset_layout": "pre_split",
+  "allow_cross_class_near_duplicates": false,
+  "feature_extractor": "mobilenetv2_gap_v1",
+  "inference_method": "SVM classifier with cosine-similar training examples",
+  "similarity_top_k": 1,
+  "similarity_selection_validation_minimum_class_recall": 0.9166666666666666,
+  "similarity_validation_accuracy": 0.9682539682539683,
+  "similarity_test_accuracy": 0.8695652173913043,
+  "similarity_test_classification_report": {
+    "healthy": {
+      "precision": 1.0,
+      "recall": 0.9230769230769231,
+      "f1-score": 0.96,
+      "support": 26.0
+    },
+    "canker": {
+      "precision": 0.7272727272727273,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6956521739130435,
+      "support": 12.0
+    },
+    "black_spot": {
+      "precision": 0.8,
+      "recall": 0.9230769230769231,
+      "f1-score": 0.8571428571428571,
+      "support": 13.0
+    },
+    "greening": {
+      "precision": 0.8571428571428571,
+      "recall": 0.8571428571428571,
+      "f1-score": 0.8571428571428571,
+      "support": 14.0
+    },
+    "scab": {
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1-score": 0.8888888888888888,
+      "support": 4.0
+    },
+    "accuracy": 0.8695652173913043,
+    "macro avg": {
+      "precision": 0.836883116883117,
+      "recall": 0.8739926739926741,
+      "f1-score": 0.8517653554175293,
+      "support": 69.0
+    },
+    "weighted avg": {
+      "precision": 0.874308300395257,
+      "recall": 0.8695652173913043,
+      "f1-score": 0.8696556345705684,
+      "support": 69.0
+    }
+  },
+  "probability_scores_available": true,
+  "train_accuracy": 1.0,
+  "validation_accuracy": 0.9523809523809523,
+  "selection_metric": "maximum minimum per-class SVM recall, tie-broken by macro F1",
+  "selection_validation_minimum_class_recall": 0.75,
+  "validation_minimum_class_recall": 0.75,
+  "validation_macro_f1": 0.9562857142857144,
+  "validation_classification_report": {
+    "healthy": {
+      "precision": 0.9310344827586207,
+      "recall": 1.0,
+      "f1-score": 0.9642857142857143,
+      "support": 27.0
+    },
+    "canker": {
+      "precision": 0.9230769230769231,
+      "recall": 1.0,
+      "f1-score": 0.96,
+      "support": 12.0
+    },
+    "black_spot": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1-score": 0.8571428571428571,
+      "support": 12.0
+    },
+    "greening": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 11.0
+    },
+    "scab": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "accuracy": 0.9523809523809523,
+    "macro avg": {
+      "precision": 0.9708222811671089,
+      "recall": 0.95,
+      "f1-score": 0.9562857142857144,
+      "support": 63.0
+    },
+    "weighted avg": {
+      "precision": 0.9557913351016799,
+      "recall": 0.9523809523809523,
+      "f1-score": 0.9498639455782313,
+      "support": 63.0
+    }
+  },
+  "test_accuracy": 0.9565217391304348,
+  "test_minimum_class_recall": 0.8461538461538461,
+  "best_params": {
+    "calibratedclassifiercv__estimator__C": 10
+  },
+  "classification_report": {
+    "healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 26.0
+    },
+    "canker": {
+      "precision": 0.8461538461538461,
+      "recall": 0.9166666666666666,
+      "f1-score": 0.88,
+      "support": 12.0
+    },
+    "black_spot": {
+      "precision": 1.0,
+      "recall": 0.8461538461538461,
+      "f1-score": 0.9166666666666666,
+      "support": 13.0
+    },
+    "greening": {
+      "precision": 0.9333333333333333,
+      "recall": 1.0,
+      "f1-score": 0.9655172413793104,
+      "support": 14.0
+    },
+    "scab": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "accuracy": 0.9565217391304348,
+    "macro avg": {
+      "precision": 0.9558974358974359,
+      "recall": 0.9525641025641025,
+      "f1-score": 0.9524367816091953,
+      "support": 69.0
+    },
+    "weighted avg": {
+      "precision": 0.9597175771088815,
+      "recall": 0.9565217391304348,
+      "f1-score": 0.9564334499416958,
+      "support": 69.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      26,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      11,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      2,
+      11,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      14,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      4
+    ]
+  ],
+  "train_size": 303,
+  "validation_size": 63,
+  "test_size": 69,
+  "duration_seconds": 25.064,
+  "model_path": "models\\citrus_mobilenet_svm.joblib"
+}
